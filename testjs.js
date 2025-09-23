@@ -78,14 +78,25 @@ const computer= getComputerChoice();
 
 console.log(playRound(human, computer));
 */
-/*
+
 const val = document.querySelector('#container');
 const display = val.firstElementChild;
 
 console.log(display);
-*/
 
-/*
+const content = document.createElement("div");
+
+const controls = document.querySelector(".two");
+
+const display2 = controls.previousElementSibling;
+console.log(display2);
+
+content.classList.add("content");
+content.textContent = "This is the glorious text-content!";
+
+container.appendChild(content);
+
+
 const div = document.createElement("div");
 
 div.style.color = "blue";
@@ -103,9 +114,17 @@ div.getAttribute("id");
 
 div.textContent = "Hello World!";
 
-div.innerHTML = "<span>Hello World!</span>";
-*/
 
-const btn = document.querySelector("#btn");
-btn.onclick = () => alert("Hello World");
 
+
+function trying(){
+    
+}
+
+const greet = (someone) => {console.log('Hello ',someone);
+
+}
+const bro = "bro";
+const man = "man";
+greet(bro);
+greet(man);
